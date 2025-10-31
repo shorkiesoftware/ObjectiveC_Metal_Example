@@ -1,0 +1,1 @@
+A simple example for getting started rendering with the Metal API on a Cocoa backend writen in Objective-C++.
